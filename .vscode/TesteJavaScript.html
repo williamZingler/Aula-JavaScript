@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="titulo">Boa</h1>
+    <input type="text" name="" id="Calculadora">
+    <h1>Calculadora</h1>
+    <br>
+    <label>Numero 1</label><br>
+    <input type="text" id="num1" >
+    <label>Numero 2</label><br>
+    <input type="text"id="num2">
+    <br>
+    <button onclick="Somar()">Somar</button>
+    
+    <button onclick="parametro(1)">1</button>
+    <button onclick="parametro(2)">2</button>
+    <button onclick="parametro(3)">3</button>
+    <button onclick="parametro(4)">4</button>
+    <button onclick="parametro(5)">5</button>
+    <button onclick="parametro(6)">6</button>
+    <button onclick="parametro(7)">7</button>
+    <button onclick="parametro(8)">8</button>
+    <button onclick="parametro(9)">9</button>
+    <button onclick="parametro(0)">0</button>
+</body>
+
+</html>
+<script>
+  function Somar(){
+    num1Var = document.getElementById('num1')
+    resultado = eval(num1var.value)
+    num2Var = document.getElementById('num2')
+    resultado = Number(num1Var.value)
+    alert("Agora é só fazer somar" + resultado)
+  }
+  function parametro(numero){
+  num1Var = document.getElementById('num1')
+  num1Var.value = num1Var.value + numero
+
+  }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
